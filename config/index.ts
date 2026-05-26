@@ -1,7 +1,7 @@
 import type { Config } from "./types";
 
 export const config = {
-	appName: "Sashflow",
+	appName: "Grape - The Ultimate AI-Powered Whatsapp Accounting",
 	// Internationalization
 	i18n: {
 		// Whether internationalization should be enabled (if disabled, you still need to define the locale you want to use below and set it as the default locale)
@@ -10,14 +10,14 @@ export const config = {
 		// You need to define a label that is shown in the language selector and a currency that should be used for pricing with this locale
 		locales: {
 			en: {
-				currency: "USD",
+				currency: "INR",
 				label: "English",
 			},
 		},
 		// The default locale is used if no locale is provided
 		defaultLocale: "en",
 		// The default currency is used for pricing if no currency is provided
-		defaultCurrency: "USD",
+		defaultCurrency: "INR",
 		// The name of the cookie that is used to determine the locale
 		localeCookieName: "NEXT_LOCALE",
 	},
@@ -54,11 +54,11 @@ export const config = {
 		// Whether users should be able to create accounts (otherwise users can only be by admins)
 		enableSignup: true,
 		// Whether users should be able to sign in with a magic link
-		enableMagicLink: true,
+		enableMagicLink: false,
 		// Whether users should be able to sign in with a social provider
 		enableSocialLogin: true,
 		// Whether users should be able to sign in with a passkey
-		enablePasskeys: true,
+		enablePasskeys: false,
 		// Whether users should be able to sign in with a password
 		enablePasswordLogin: true,
 		// Whether users should be activate two factor authentication
@@ -73,14 +73,14 @@ export const config = {
 	// Mails
 	mails: {
 		// the from address for mails
-		from: "info@sashflow.com",
+		from: "info@grape.com",
 	},
 	// Frontend
 	ui: {
 		// the themes that should be available in the app
 		enabledThemes: ["light", "dark"],
 		// the default theme
-		defaultTheme: "dark",
+		defaultTheme: "light",
 		// the saas part of the application
 		saas: {
 			// whether the saas part should be enabled (otherwise all routes will be redirect to the marketing page)
@@ -109,7 +109,7 @@ export const config = {
 		// whether the contact form should be enabled
 		enabled: true,
 		// the email to which the contact form messages should be sent
-		to: "info@sashflow.com",
+		to: "info@grape.com",
 		// the subject of the email
 		subject: "Contact form message",
 	},
@@ -130,7 +130,7 @@ export const config = {
 							.NEXT_PUBLIC_PRICE_ID_PRO_MONTHLY as string,
 						interval: "month",
 						amount: 29,
-						currency: "USD",
+						currency: "INR",
 						seatBased: true,
 						trialPeriodDays: 7,
 					},
@@ -140,7 +140,7 @@ export const config = {
 							.NEXT_PUBLIC_PRICE_ID_PRO_YEARLY as string,
 						interval: "year",
 						amount: 290,
-						currency: "USD",
+						currency: "INR",
 						seatBased: true,
 						trialPeriodDays: 7,
 					},
@@ -153,7 +153,7 @@ export const config = {
 						productId: process.env
 							.NEXT_PUBLIC_PRICE_ID_LIFETIME as string,
 						amount: 799,
-						currency: "USD",
+						currency: "INR",
 					},
 				],
 			},
